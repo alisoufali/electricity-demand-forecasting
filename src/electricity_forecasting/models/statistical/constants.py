@@ -1,0 +1,10 @@
+SUPPORTED_STATISTICAL_MODELS = {"sarimax", "ets", "prophet"}
+DEFAULT_STATISTICAL_MODEL_NAME = "classical_selected_series"
+DEFAULT_HORIZON_LABELS_HOURLY = {
+    1: "1_hour",
+    24: "24_hours",
+    168: "7_days",
+}
+HOURLY_FREQUENCY_MINUTES = 60
+NATIVE_15_MINUTE_FREQUENCY = 15
+MIN_PROPHET_HISTORY_ROWS = 30
