@@ -216,3 +216,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project data, local training outputs, and generated archives
+data/
+lightning_logs/
+wandb/
+mlruns/
+*.tar
+*.tar.gz
+*.tar.xz
+*.zip
+*.7z
+*.rar
+
+# Local lock files can be regenerated from pyproject.toml.
+uv.lock
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

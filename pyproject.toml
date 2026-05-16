@@ -1,0 +1,65 @@
+[project]
+name = "electricity-demand-forecasting"
+version = "0.1.0"
+description = "End-to-end electricity demand forecasting and anomaly detection on high-frequency smart-meter time-series data"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.2.0",
+    "jupyterlab>=4.5.7",
+    "lightgbm>=4.6.0",
+    "loguru>=0.7.3",
+    "matplotlib>=3.10.9",
+    "neuralforecast>=3.1.8",
+    "numpy>=2.4.4",
+    "pandas>=3.0.3",
+    "pyarrow>=24.0.0",
+    "pydantic>=2.13.4",
+    "rich>=15.0.0",
+    "scikit-learn>=1.8.0",
+    "statsmodels>=0.14.6",
+    "tabulate>=0.9.0",
+    "torch>=2.12.0",
+    "typer>=0.25.1",
+]
+
+[tool.ruff]
+line-length = 120
+indent-width = 4
+
+[tool.ruff.format]
+indent-style = "space"
+quote-style = "double"
+docstring-code-format = true
+docstring-code-line-length = 120
+
+[tool.ruff.lint]
+select = [
+    "F",      # Pyflakes
+    "B",      # flake8-bugbear
+    "SIM",    # flake8-simplify
+    "ASYNC",  # flake8-async
+    "E",      # pycodestyle-errors
+    "W",      # pycodestyle-warnings
+    "UP",     # pyupgrade
+    "I",      # isort
+    "N",      # namings
+    "FURB",   # refurb
+    "PL",     # pylint
+]
+
+[tool.ruff.lint.pylint]
+max-statements = 125
+max-branches = 25
+max-args = 15
+
+[tool.ruff.lint.pycodestyle]
+max-line-length = 120
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.13",
+]
