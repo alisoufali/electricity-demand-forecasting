@@ -1,0 +1,7 @@
+series_group,horizon_steps,horizon_label,model,fit_rows_available,validation_rows_available,evaluation_rows,fit_rows_used,validation_rows_used,series_count,best_iteration
+aggregate,4,1_hour,lightgbm_global_by_group,117845,13094,8640,117845,13094,1,94
+aggregate,96,24_hours,lightgbm_global_by_group,117762,13085,8640,117762,13085,1,88
+aggregate,672,7_days,lightgbm_global_by_group,117244,13027,8640,117244,13027,1,62
+client,4,1_hour,lightgbm_global_by_group,3535350,392820,259200,1000000,200000,30,85
+client,96,24_hours,lightgbm_global_by_group,3532860,392550,259200,1000000,200000,30,80
+client,672,7_days,lightgbm_global_by_group,3517320,390810,259200,1000000,200000,30,69

@@ -1,0 +1,68 @@
+{
+  "stage": "Classical Statistical Forecasting",
+  "inputs": {
+    "aggregate": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/data/processed/electricity_aggregate.parquet",
+    "long_selected": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/data/processed/electricity_long_selected.parquet"
+  },
+  "parameters": {
+    "models": [
+      "sarimax",
+      "ets"
+    ],
+    "resample_frequency": "1h",
+    "resample_aggregation": "mean",
+    "horizons": [
+      1,
+      24,
+      168
+    ],
+    "evaluation_days": 30,
+    "evaluation_start": "2014-12-02 00:00:00",
+    "evaluation_end": "2015-01-01 00:00:00",
+    "train_window_days": 180,
+    "origin_stride_steps": 24,
+    "max_client_series": 3,
+    "include_aggregate": true,
+    "sarimax_order": [
+      1,
+      0,
+      0
+    ],
+    "sarimax_seasonal_order": [
+      1,
+      0,
+      0,
+      24
+    ],
+    "ets_seasonal_periods": 24,
+    "prophet_daily_seasonality": true,
+    "prophet_weekly_seasonality": true,
+    "random_state": 42
+  },
+  "data": {
+    "input_panel_rows": 561024,
+    "resampled_panel_rows": 140260,
+    "selected_panel_rows": 140260,
+    "selected_series_count": 4,
+    "prediction_rows": 672,
+    "baseline_prediction_rows": 1008,
+    "frequency_minutes": 60
+  },
+  "outputs": {
+    "statistical_report": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/statistical_model_report.md",
+    "statistical_manifest": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/statistical_model_manifest.json",
+    "statistical_metrics": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/tables/statistical_model_metrics.csv",
+    "statistical_metrics_by_series": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/tables/statistical_model_metrics_by_series.csv",
+    "statistical_internal_baseline_metrics": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/tables/statistical_internal_baseline_metrics.csv",
+    "statistical_baseline_comparison": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/tables/statistical_baseline_comparison.csv",
+    "statistical_training_summary": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/tables/statistical_training_summary.csv",
+    "statistical_model_predictions": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/tables/statistical_model_predictions.csv",
+    "statistical_predictions_parquet": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/data/interim/statistical/statistical_predictions.parquet",
+    "statistical_forecast_examples": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/figures/statistical_forecast_examples.png"
+  },
+  "notes": [
+    "Classical models are evaluated on selected series only to keep runtime reasonable.",
+    "Default resampling is hourly, so metrics are not directly comparable to 15-minute ML metrics.",
+    "Prophet is implemented as an optional model and requires `uv add prophet` before use."
+  ]
+}

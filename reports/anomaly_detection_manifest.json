@@ -1,0 +1,55 @@
+{
+  "stage": "Anomaly Detection",
+  "inputs": {
+    "prediction_source": "data/interim/ml/ml_predictions.parquet"
+  },
+  "parameters": {
+    "prediction_source_path": "data/interim/ml/ml_predictions.parquet",
+    "prediction_source_name": "lightgbm_forecast",
+    "horizons": null,
+    "models": null,
+    "series_groups": null,
+    "max_client_series": null,
+    "residual_z_threshold": 4.0,
+    "percentage_error_threshold": 60.0,
+    "rolling_window_steps": 672,
+    "rolling_min_periods": 96,
+    "rolling_z_threshold": 5.0,
+    "daily_z_threshold": 4.0,
+    "daily_trailing_days": 21,
+    "daily_min_periods": 7,
+    "preferred_observed_horizon_steps": 4,
+    "preferred_observed_model": null,
+    "max_anomaly_rows": 10000
+  },
+  "data": {
+    "prediction_rows_loaded": 803520,
+    "prediction_rows_scored": 803520,
+    "series_count": 31,
+    "residual_anomaly_rows": 29500,
+    "rolling_anomaly_rows": 36,
+    "pattern_break_rows": 92,
+    "combined_anomaly_rows": 10000,
+    "earliest_target": "2014-10-03 00:00:00",
+    "latest_target": "2014-12-31 23:45:00"
+  },
+  "outputs": {
+    "anomaly_report": "reports/anomaly_detection_report.md",
+    "anomaly_manifest": "reports/anomaly_detection_manifest.json",
+    "anomalies_csv": "reports/tables/anomalies.csv",
+    "anomalies_parquet": "data/interim/anomalies/anomalies.parquet",
+    "series_summary": "reports/tables/anomaly_summary_by_series.csv",
+    "method_summary": "reports/tables/anomaly_method_summary.csv",
+    "residual_summary": "reports/tables/residual_anomaly_summary.csv",
+    "rolling_summary": "reports/tables/rolling_anomaly_summary.csv",
+    "pattern_break_days": "reports/tables/pattern_break_days.csv",
+    "forecast_examples": "reports/figures/anomaly_forecast_examples.png",
+    "daily_pattern_break_examples": "reports/figures/anomaly_daily_pattern_breaks.png"
+  },
+  "notes": [
+    "Forecast residual anomalies use the chosen prediction source as the residual baseline.",
+    "Rolling observed anomalies use trailing shifted history only.",
+    "Daily pattern-break detection is retrospective and intended for candidate review.",
+    "Candidate anomalies should be reviewed with calendar, weather, and domain context."
+  ]
+}

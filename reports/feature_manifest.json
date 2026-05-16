@@ -1,0 +1,56 @@
+{
+  "stage": "Leakage-Safe Feature Engineering",
+  "inputs": {
+    "aggregate_path": "data/processed/electricity_aggregate.parquet",
+    "long_selected_path": "data/processed/electricity_long_selected.parquet",
+    "baseline_manifest_path": "reports/baseline_manifest.json",
+    "baseline_best_models_path": "reports/tables/baseline_best_models.csv"
+  },
+  "parameters": {
+    "horizons": [
+      4,
+      96,
+      672
+    ],
+    "lags": [
+      1,
+      4,
+      96,
+      672
+    ],
+    "rolling_windows": [
+      4,
+      96,
+      672
+    ],
+    "rolling_min_periods": 4,
+    "include_aggregate": true,
+    "max_client_series": null,
+    "evaluation_start": "2014-10-03T00:00:00",
+    "evaluation_end": "2014-12-31T23:45:00",
+    "frequency_minutes": 15
+  },
+  "data": {
+    "panel_rows": 4347936,
+    "series_count": 31,
+    "feature_matrix_rows": 12957287,
+    "feature_matrix_columns": 56,
+    "feature_column_count": 47,
+    "train_rows": 12153767,
+    "evaluation_rows": 803520,
+    "evaluation_window_source": "baseline_manifest"
+  },
+  "outputs": {
+    "feature_matrix": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/data/processed/feature_matrix.parquet",
+    "feature_engineering_report": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/feature_engineering_report.md",
+    "feature_manifest": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/feature_manifest.json",
+    "feature_summary": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/tables/feature_summary.csv",
+    "feature_validation_sample": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/tables/feature_validation_sample.csv"
+  },
+  "notes": [
+    "Features are computed at forecast origin timestamps.",
+    "Lag features use groupwise shift, and rolling features use shifted history.",
+    "Target calendar features are included because future timestamps are known in advance.",
+    "Split labels are based on target_ds to avoid future leakage."
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "stage": "Neural Forecasting",
+  "inputs": {
+    "aggregate_path": "data/processed/electricity_aggregate.parquet",
+    "long_selected_path": "data/processed/electricity_long_selected.parquet"
+  },
+  "parameters": {
+    "models": [
+      "nhits"
+    ],
+    "resample_frequency": "1h",
+    "resample_aggregation": "mean",
+    "horizons": [
+      1,
+      24,
+      168
+    ],
+    "n_windows": 3,
+    "origin_stride_steps": 24,
+    "val_size": 0,
+    "history_days": 240,
+    "max_client_series": 3,
+    "include_aggregate": true,
+    "input_size_multiplier": 2,
+    "min_input_size": 24,
+    "max_input_size": 336,
+    "max_steps": 150,
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "windows_batch_size": 256,
+    "accelerator": "cpu",
+    "devices": 1,
+    "random_state": 42
+  },
+  "data": {
+    "panel_rows": 23044,
+    "series_count": 4,
+    "series_group_count": 2,
+    "prediction_rows": 2316,
+    "baseline_prediction_rows": 6948,
+    "frequency_minutes": 60,
+    "start_timestamp": "2014-05-06 00:00:00",
+    "end_timestamp": "2015-01-01 00:00:00"
+  },
+  "outputs": {
+    "full_predictions": "data/interim/neural/neural_predictions.parquet",
+    "metrics": "reports/tables/neural_model_metrics.csv",
+    "metrics_by_series": "reports/tables/neural_model_metrics_by_series.csv",
+    "internal_baseline_metrics": "reports/tables/neural_internal_baseline_metrics.csv",
+    "baseline_comparison": "reports/tables/neural_baseline_comparison.csv",
+    "training_summary": "reports/tables/neural_training_summary.csv",
+    "prediction_sample": "reports/tables/neural_model_predictions.csv",
+    "forecast_examples": "reports/figures/neural_forecast_examples.png",
+    "report": "reports/neural_model_report.md",
+    "manifest": "reports/neural_model_manifest.json"
+  },
+  "notes": [
+    "The neural workflow uses hourly resampling by default to keep neural runtime manageable.",
+    "Same-grid baselines are computed on the exact neural cross-validation target grid.",
+    "This stage demonstrates neural forecasting exposure; LightGBM remains the primary practical model unless  neural results justify more tuning.The default accelerator is CPU to avoid PyTorch Lightning auto-selecting incompatible local CUDA hardware."
+  ]
+}

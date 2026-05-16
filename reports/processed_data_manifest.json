@@ -1,0 +1,51 @@
+{
+  "raw_file": "data/raw/uci_electricity/LD2011_2014.txt",
+  "target_unit": "kw",
+  "row_count": 140256,
+  "start_timestamp": "2011-01-01T00:15:00",
+  "end_timestamp": "2015-01-01T00:00:00",
+  "frequency": "15min",
+  "selected_client_count": 30,
+  "selected_clients": [
+    "MT_362",
+    "MT_196",
+    "MT_279",
+    "MT_370",
+    "MT_208",
+    "MT_228",
+    "MT_220",
+    "MT_364",
+    "MT_194",
+    "MT_241",
+    "MT_339",
+    "MT_163",
+    "MT_216",
+    "MT_147",
+    "MT_276",
+    "MT_191",
+    "MT_363",
+    "MT_323",
+    "MT_161",
+    "MT_157",
+    "MT_345",
+    "MT_357",
+    "MT_218",
+    "MT_224",
+    "MT_166",
+    "MT_328",
+    "MT_351",
+    "MT_213",
+    "MT_314",
+    "MT_064"
+  ],
+  "outputs": {
+    "wide": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/data/processed/electricity_wide.parquet",
+    "aggregate": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/data/processed/electricity_aggregate.parquet",
+    "long_selected": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/data/processed/electricity_long_selected.parquet"
+  },
+  "notes": {
+    "wide": "All client series preserved in wide format.",
+    "aggregate": "Total load across all clients at each timestamp.",
+    "long_selected": "Selected clients only, in unique_id/ds/y format for modeling."
+  }
+}

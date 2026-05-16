@@ -1,0 +1,9 @@
+unique_id,series_group,model,train_rows,prediction_rows,order,seasonal_order,aic,bic
+MT_196,client,sarimax,4320,84,"(1, 0, 0)","(1, 0, 0, 24)",74953.41786579826,74972.51348630151
+MT_196,client,ets,4320,84,,seasonal_periods=24,63012.38429321225,63178.03057092444
+MT_279,client,sarimax,4320,84,"(1, 0, 0)","(1, 0, 0, 24)",69351.09087700126,69370.18649750452
+MT_279,client,ets,4320,84,,seasonal_periods=24,55624.314747123535,55789.96102483573
+MT_362,client,sarimax,4320,84,"(1, 0, 0)","(1, 0, 0, 24)",90829.82682762569,90848.92244812894
+MT_362,client,ets,4320,84,,seasonal_periods=24,74880.28010732212,75045.92638503431
+aggregate_total,aggregate,sarimax,4320,84,"(1, 0, 0)","(1, 0, 0, 24)",96100.42213060489,96119.51775110814
+aggregate_total,aggregate,ets,4320,84,,seasonal_periods=24,77381.87441658688,77547.52069429908

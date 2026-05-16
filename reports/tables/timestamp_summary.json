@@ -1,0 +1,11 @@
+{
+  "rows": 140256,
+  "start_timestamp": "2011-01-01T00:15:00",
+  "end_timestamp": "2015-01-01T00:00:00",
+  "duplicate_timestamps": 0,
+  "expected_frequency": "15min",
+  "observed_unique_step_count": 1,
+  "non_15min_step_count": 0,
+  "expected_rows_from_range": 140256,
+  "missing_timestamp_count": 0
+}

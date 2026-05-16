@@ -1,0 +1,8 @@
+stage,artifact,summary
+EDA,reports/eda_report.md,"Confirmed continuous 15-minute aggregate grid, strong daily/weekly seasonality, and client sparsity/activation effects."
+Baseline Forecasting,reports/tables/baseline_metrics.csv,"Established last-value and seasonal-naive benchmarks for 1-hour, 24-hour, and 7-day horizons."
+Feature Engineering,data/processed/feature_matrix.parquet,Built leakage-safe supervised feature matrix with 32 feature columns across aggregate and selected client series.
+LightGBM Forecasting,reports/tables/ml_baseline_comparison.csv,LightGBM beat the best baseline in 6/6 series-group/horizon comparisons by WAPE.
+Statistical Forecasting,reports/tables/statistical_model_metrics.csv,SARIMAX/ETS provided classical hourly selected-series references; 1/12 rows beat their sparse internal baseline by WAPE.
+Anomaly Detection,reports/tables/anomalies.csv,"Generated 10000 candidate anomalies across residual, rolling-z, and daily pattern-break methods."
+Neural Forecasting,reports/tables/neural_model_metrics.csv,NHITS completed lightweight CPU neural forecasting and beat its internal baseline in 1/6 comparisons by WAPE.

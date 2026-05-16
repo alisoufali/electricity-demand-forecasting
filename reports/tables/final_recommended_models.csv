@@ -1,0 +1,7 @@
+series_group,horizon_label,stage,model_family,model,wape,mae,rmse,n_obs,model_role
+aggregate,1_hour,lightgbm_ml,machine_learning,lightgbm_global_by_group,2.581174919821992,5454.406769399131,8369.784417279161,8640,recommended practical forecasting model
+aggregate,24_hours,lightgbm_ml,machine_learning,lightgbm_global_by_group,3.965957888866616,8380.659284291272,13255.165894490068,8640,recommended practical forecasting model
+aggregate,7_days,lightgbm_ml,machine_learning,lightgbm_global_by_group,5.428421467020518,11471.06248766365,18823.93370180572,8640,recommended practical forecasting model
+client,1_hour,lightgbm_ml,machine_learning,lightgbm_global_by_group,8.631533078278071,419.36889065593584,1343.3875131540117,259200,recommended practical forecasting model
+client,24_hours,lightgbm_ml,machine_learning,lightgbm_global_by_group,9.624361226419516,467.6061198158253,1512.383852291524,259200,recommended practical forecasting model
+client,7_days,lightgbm_ml,machine_learning,lightgbm_global_by_group,10.87565153740685,528.4009085107629,1898.1975679472189,259200,recommended practical forecasting model

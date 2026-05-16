@@ -1,0 +1,13 @@
+{
+  "row_count": 140256,
+  "client_count": 370,
+  "all_zero_client_count": 0,
+  "active_client_count": 370,
+  "total_missing_values": 0,
+  "total_negative_values": 0,
+  "global_min_load": 0.0,
+  "global_max_load": 192800.0,
+  "mean_total_load": 195556.9425263531,
+  "max_total_load": 452652.5955674096,
+  "rows_with_zero_total_load": 0
+}

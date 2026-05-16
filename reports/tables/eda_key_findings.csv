@@ -1,0 +1,5 @@
+topic,finding,modeling_implication
+Data continuity,Aggregate series has 140256 rows and 0 missing 15-minute timestamps.,Chronological validation can use the native 15-minute grid.
+Client activity,370 clients have nonzero activity; 43 clients are zero for more than half of the observed rows.,Individual-client models should account for activation and sparsity effects.
+Client concentration,The largest selected contributor by total load is MT_362.,"Aggregate demand can be smoother than individual loads, but high-load clients may dominate errors."
+Anomaly candidates,The strongest candidate anomalous day is 2015-01-01.,Forecast residuals should be inspected in a later anomaly-detection stage.

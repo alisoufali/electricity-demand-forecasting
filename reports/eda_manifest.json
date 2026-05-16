@@ -1,0 +1,43 @@
+{
+  "stage": "EDA",
+  "inputs": {
+    "wide_path": "data/processed/electricity_wide.parquet",
+    "aggregate_path": "data/processed/electricity_aggregate.parquet",
+    "long_selected_path": "data/processed/electricity_long_selected.parquet"
+  },
+  "parameters": {
+    "max_clients_plot": 6,
+    "anomaly_window_days": 28,
+    "top_anomaly_days": 20,
+    "max_autocorr_lag": 672,
+    "selected_clients_for_plots": [
+      "MT_362",
+      "MT_196",
+      "MT_279",
+      "MT_370",
+      "MT_208",
+      "MT_228"
+    ]
+  },
+  "outputs": {
+    "eda_report": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/eda_report.md",
+    "eda_manifest": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/eda_manifest.json",
+    "aggregate_time_summary": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/tables/aggregate_time_summary.csv",
+    "client_profile_summary": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/tables/client_profile_summary.csv",
+    "daily_profile_summary": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/tables/daily_profile_summary.csv",
+    "weekly_profile_summary": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/tables/weekly_profile_summary.csv",
+    "anomaly_candidate_days": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/tables/anomaly_candidate_days.csv",
+    "aggregate_autocorrelation": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/tables/aggregate_autocorrelation.csv",
+    "eda_key_findings": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/tables/eda_key_findings.csv",
+    "aggregate_full_timeseries": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/figures/aggregate_full_timeseries.png",
+    "aggregate_daily_profile": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/figures/aggregate_daily_profile.png",
+    "aggregate_weekly_profile": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/figures/aggregate_weekly_profile.png",
+    "aggregate_monthly_trend": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/figures/aggregate_monthly_trend.png",
+    "aggregate_rolling_mean_std": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/figures/aggregate_rolling_mean_std.png",
+    "selected_clients_timeseries": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/figures/selected_clients_timeseries.png",
+    "selected_clients_daily_profiles": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/figures/selected_clients_daily_profiles.png",
+    "selected_clients_weekly_heatmap": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/figures/selected_clients_weekly_heatmap.png",
+    "autocorrelation_aggregate": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/figures/autocorrelation_aggregate.png",
+    "anomaly_candidate_days_figure": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/figures/anomaly_candidate_days.png"
+  }
+}

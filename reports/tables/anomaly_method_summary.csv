@@ -1,0 +1,4 @@
+anomaly_method,anomaly_count,series_count,max_anomaly_score,mean_anomaly_score
+forecast_residual,9942,31,518.7691007092512,9.828016228775864
+daily_pattern_break,41,25,30.29134149898018,10.312483157428609
+rolling_observed_zscore,17,3,26.9620481093951,10.515898973784886

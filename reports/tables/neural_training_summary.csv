@@ -1,0 +1,4 @@
+horizon_steps,horizon_label,models,input_size,n_windows,origin_stride_steps,series_count,training_rows_available,prediction_rows,max_steps,accelerator,devices
+1,1_hour,nhits,24,3,24,4,23044,12,150,cpu,1
+24,24_hours,nhits,48,3,24,4,23044,288,150,cpu,1
+168,7_days,nhits,336,3,24,4,23044,2016,150,cpu,1

@@ -1,0 +1,42 @@
+{
+  "stage": "Baseline Forecasting",
+  "inputs": {
+    "aggregate_path": "data/processed/electricity_aggregate.parquet",
+    "long_selected_path": "data/processed/electricity_long_selected.parquet"
+  },
+  "parameters": {
+    "horizons": [
+      4,
+      96,
+      672
+    ],
+    "evaluation_days": 90,
+    "evaluation_start_argument": null,
+    "evaluation_end_argument": null,
+    "include_aggregate": true,
+    "max_client_series": null,
+    "prediction_sample_rows": 50,
+    "plot_series": "aggregate_total"
+  },
+  "evaluation_window": {
+    "start": "2014-10-03T00:00:00",
+    "end": "2014-12-31T23:45:00",
+    "excluded_partial_final_day": true
+  },
+  "data": {
+    "series_count": 31,
+    "panel_rows": 4347936,
+    "prediction_rows": 4017600,
+    "target_rows": 803520
+  },
+  "outputs": {
+    "baseline_report": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/baseline_model_report.md",
+    "baseline_manifest": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/baseline_manifest.json",
+    "baseline_metrics": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/tables/baseline_metrics.csv",
+    "baseline_metrics_by_series": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/tables/baseline_metrics_by_series.csv",
+    "baseline_best_models": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/tables/baseline_best_models.csv",
+    "baseline_predictions_sample": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/tables/baseline_predictions_sample.csv",
+    "baseline_predictions_parquet": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/data/interim/baselines/baseline_predictions.parquet",
+    "baseline_forecast_examples": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/figures/baseline_forecast_examples.png"
+  }
+}

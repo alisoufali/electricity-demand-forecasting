@@ -1,0 +1,56 @@
+{
+  "stage": "Machine-Learning Forecasting",
+  "inputs": {
+    "feature_matrix_path": "data/processed/feature_matrix.parquet",
+    "baseline_metrics_path": "reports/tables/baseline_metrics.csv"
+  },
+  "parameters": {
+    "horizons": [
+      4,
+      96,
+      672
+    ],
+    "series_groups": [
+      "aggregate",
+      "client"
+    ],
+    "model_name": "lightgbm_global_by_group",
+    "max_client_series": null,
+    "max_train_rows_per_model": 1000000,
+    "max_validation_rows_per_model": 200000,
+    "validation_fraction": 0.1,
+    "n_estimators": 600,
+    "learning_rate": 0.05,
+    "num_leaves": 63,
+    "early_stopping_rounds": 50,
+    "n_jobs": 1,
+    "random_state": 42,
+    "feature_column_count": 49
+  },
+  "data": {
+    "feature_rows_loaded": 12957287,
+    "feature_columns_used": 49,
+    "series_count": 31,
+    "prediction_rows": 803520,
+    "models_trained": 6,
+    "series_id_mapping_size": 31
+  },
+  "outputs": {
+    "ml_report": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/ml_model_report.md",
+    "ml_manifest": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/ml_model_manifest.json",
+    "ml_metrics": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/tables/ml_model_metrics.csv",
+    "ml_metrics_by_series": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/tables/ml_model_metrics_by_series.csv",
+    "ml_baseline_comparison": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/tables/ml_baseline_comparison.csv",
+    "ml_feature_importance": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/tables/ml_feature_importance.csv",
+    "ml_training_summary": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/tables/ml_training_summary.csv",
+    "ml_model_predictions": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/tables/ml_model_predictions.csv",
+    "ml_predictions_parquet": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/data/interim/ml/ml_predictions.parquet",
+    "ml_forecast_examples": "/home/alisoufali/Desktop/Projects/electricity-demand-forecasting/reports/figures/ml_forecast_examples.png"
+  },
+  "notes": [
+    "LightGBM models are trained separately by series group and horizon.",
+    "Early stopping uses only the final chronological slice of the training split.",
+    "Evaluation metrics are computed on feature evaluation rows only.",
+    "The default training-row cap is a runtime compromise; remove or increase it for a final exhaustive run."
+  ]
+}

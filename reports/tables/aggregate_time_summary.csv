@@ -1,0 +1,2 @@
+row_count,start_timestamp,end_timestamp,duplicate_timestamps,observed_step_count,non_15min_step_count,expected_rows_from_range,missing_timestamp_count,mean_load,median_load,min_load,max_load,std_load,zero_count
+140256,2011-01-01T00:15:00,2015-01-01T00:00:00,0,1,0,140256,0,195556.9425263531,167856.51352594822,342.5955085040956,452652.5955674096,84259.0597675017,0
